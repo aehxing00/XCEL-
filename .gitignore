@@ -1,0 +1,17 @@
+# Exclude raw multi-GB sequencing files, large scRNA-seq matrices, and model checkpoints
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.h5ad
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+__pycache__/
+*.pyc
+.DS_Store

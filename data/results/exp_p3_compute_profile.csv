@@ -1,0 +1,6 @@
+method,trainable_params_M,wall_sec_250steps,peak_vram_gb
+loraplus,3.26,51.32,9.871
+lwf,3.26,52.53,9.887
+adamw,3.26,51.81,9.88
+ewc,3.26,53.22,9.881
+xcel,0.79,70.13,13.526

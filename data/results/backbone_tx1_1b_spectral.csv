@@ -1,0 +1,5 @@
+backbone,group,n_params,grad_ratio_pig_hum,O_spec,erank_hum_pct,erank_pig_pct
+Tahoe-x1-1B,chem,13037568,0.8459,0.176,6.69,2.28
+Tahoe-x1-1B,lora_A,2768896,0.2934,0.8689,0.66,0.21
+Tahoe-x1-1B,lora_B,3538952,0.2803,0.1441,35.25,26.71
+Tahoe-x1-1B,ALL,19345416,0.2971,0.8682,0.69,0.34

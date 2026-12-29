@@ -1,0 +1,15 @@
+pathway,n_splitB_genes,true_mean_log2FC,zeroshot_mean_pred,xcel_mean_pred,pw_rho_zeroshot,pw_rho_xcel
+GC_Target_Core,7,0.8196,0.3061,1.2142,0.0418,0.1385
+IFN_Alpha_Response,11,-0.03,0.4589,-0.0031,0.0418,0.1385
+IFN_Gamma_Response,4,0.3957,0.7837,-0.5984,0.0418,0.1385
+TNF_NFkB_Signaling,8,-0.053,0.496,0.0455,0.0418,0.1385
+IL6_JAK_STAT3,10,0.3102,0.1047,-0.2786,0.0418,0.1385
+Inflammatory_Response,4,0.3477,-0.4287,1.6875,0.0418,0.1385
+Oxidative_Phosphorylation,3,-0.0308,0.483,0.131,0.0418,0.1385
+Glycolysis_Metabolism,5,-0.1443,1.7357,2.6221,0.0418,0.1385
+Apoptosis_Survival,3,0.196,-0.2878,1.5289,0.0418,0.1385
+Cell_Cycle_E2F,3,0.1369,3.7553,1.3978,0.0418,0.1385
+Myc_Ribosome_Translation,8,0.0066,-0.2986,1.029,0.0418,0.1385
+Hypoxia_Stress,5,0.4025,0.5213,2.3838,0.0418,0.1385
+TGFb_Fibrosis_ECM,7,-0.1705,-2.0658,1.0131,0.0418,0.1385
+PI3K_AKT_mTOR,8,0.3663,0.1637,1.994,0.0418,0.1385

@@ -1,0 +1,13 @@
+species,creeds_id,drug,method,n_anchor,n_eval,eval_rho,eval_auc,spillover_rho,spec_gap,hum_delta_ret_pct,sec
+mouse,drug:3466,Resveratrol,zeroshot,254,122,-0.0199,0.5362,-0.2584,0.2385,100.0,5.7
+mouse,drug:3466,Resveratrol,adamw,254,125,0.5548,0.8715,0.1254,0.4294,45.2,60.0
+mouse,drug:3466,Resveratrol,xenosf,254,124,0.4825,0.8409,-0.2242,0.7067,76.4,69.0
+mouse,drug:3442,Curcumin,zeroshot,275,187,0.0558,0.5372,0.1445,-0.0887,100.0,5.7
+mouse,drug:3442,Curcumin,adamw,275,185,0.1917,0.6499,0.0338,0.1579,-23.0,59.4
+mouse,drug:3442,Curcumin,xenosf,275,188,0.0925,0.5747,0.0403,0.0522,103.2,70.4
+mouse,drug:3432,Quercetin,zeroshot,223,110,0.0504,0.5387,-0.0069,0.0573,100.0,5.7
+mouse,drug:3432,Quercetin,adamw,223,110,0.1116,0.6235,-0.0708,0.1824,-10.4,56.7
+mouse,drug:3432,Quercetin,xenosf,223,109,-0.0595,0.5402,-0.0424,-0.0171,134.4,70.3
+rat,drug:3409,Quercetin,zeroshot,235,166,-0.0836,0.4836,-0.081,-0.0026,100.0,5.8
+rat,drug:3409,Quercetin,adamw,235,159,0.2629,0.6816,0.1312,0.1317,-2.2,67.5
+rat,drug:3409,Quercetin,xenosf,235,161,0.2304,0.6452,0.0888,0.1416,120.5,73.3

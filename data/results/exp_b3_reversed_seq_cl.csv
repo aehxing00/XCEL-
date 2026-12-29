@@ -1,0 +1,5 @@
+method,stage,T1_JAKi_auc100,T2_GC_rho,T2_GC_auc,HumRet_pct
+adamw,T1_PigJAKi,0.7668,,,10.2
+adamw,T2_PigGC,0.7392,0.3895,0.703,37.3
+xcel,T1_PigJAKi,0.7148,,,155.9
+xcel,T2_PigGC,0.6759,0.3356,0.6708,120.7

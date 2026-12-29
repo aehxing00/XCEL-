@@ -1,0 +1,5 @@
+backbone,group,n_params,grad_ratio_pig_hum,O_spec,erank_hum_pct,erank_pig_pct
+ChemCPA,chem,137433,1015761902.5444,0.0,0.06,0.15
+ChemCPA,enc,719904,0.0,0.0,2.43,0.0
+ChemCPA,dec,1235872,0.0,0.0,0.0,0.0
+ChemCPA,ALL,2093209,10006075.9669,0.0,0.0,0.01

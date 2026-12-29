@@ -1,0 +1,31 @@
+species,creeds_id,drug,matched_comp,method,n_anchor,n_eval,eval_rho,eval_auc,spillover_rho,spec_gap,hum_delta_ret_pct
+mouse,drug:3276,Fasudil,Fasudil (HA-1077) HCl,zeroshot,251,170,-0.0795,0.4754,0.019,-0.0985,100.0
+mouse,drug:3276,Fasudil,Fasudil (HA-1077) HCl,adamw,251,171,0.5763,0.8492,0.0766,0.4997,-48.8
+mouse,drug:3276,Fasudil,Fasudil (HA-1077) HCl,xenosf,251,178,0.4154,0.7284,-0.0844,0.4998,109.9
+mouse,drug:3277,Fasudil,Fasudil (HA-1077) HCl,zeroshot,236,164,-0.0308,0.448,-0.0931,0.0623,100.0
+mouse,drug:3277,Fasudil,Fasudil (HA-1077) HCl,adamw,236,161,0.3532,0.7082,0.0216,0.3316,100.8
+mouse,drug:3277,Fasudil,Fasudil (HA-1077) HCl,xenosf,236,163,0.2993,0.6755,-0.0912,0.3905,133.4
+mouse,drug:3275,Fasudil,Fasudil (HA-1077) HCl,zeroshot,257,180,0.1316,0.5866,0.0819,0.0497,100.0
+mouse,drug:3275,Fasudil,Fasudil (HA-1077) HCl,adamw,257,179,0.434,0.7855,0.1753,0.2587,-137.9
+mouse,drug:3275,Fasudil,Fasudil (HA-1077) HCl,xenosf,257,181,0.4776,0.8437,-0.0406,0.5182,103.6
+mouse,drug:3466,Resveratrol,Resveratrol,zeroshot,254,111,-0.0955,0.4462,-0.0514,-0.0441,100.0
+mouse,drug:3466,Resveratrol,Resveratrol,adamw,254,113,0.4668,0.8079,0.1047,0.3621,138.9
+mouse,drug:3466,Resveratrol,Resveratrol,xenosf,254,108,0.386,0.7833,-0.0758,0.4618,103.6
+mouse,drug:3467,Resveratrol,Resveratrol,zeroshot,236,132,0.0347,0.4853,-0.0574,0.0921,100.0
+mouse,drug:3467,Resveratrol,Resveratrol,adamw,236,139,0.4481,0.7313,0.0237,0.4244,99.6
+mouse,drug:3467,Resveratrol,Resveratrol,xenosf,236,144,0.1737,0.6247,-0.0192,0.1929,112.9
+mouse,drug:3442,Curcumin,Curcumin,zeroshot,275,173,-0.0659,0.2429,0.1155,-0.1814,100.0
+mouse,drug:3442,Curcumin,Curcumin,adamw,275,170,0.0185,0.6844,0.1537,-0.1352,42.1
+mouse,drug:3442,Curcumin,Curcumin,xenosf,275,179,0.0586,0.4615,-0.1299,0.1885,101.0
+mouse,drug:3619,Estradiol,2-Methoxyestradiol (2-MeOE2),zeroshot,262,157,-0.1209,0.3988,-0.0622,-0.0587,100.0
+mouse,drug:3619,Estradiol,2-Methoxyestradiol (2-MeOE2),adamw,262,157,0.2969,0.6421,0.206,0.0909,-90.9
+mouse,drug:3619,Estradiol,2-Methoxyestradiol (2-MeOE2),xenosf,262,154,0.2878,0.6615,0.0496,0.2382,106.1
+mouse,drug:3625,Estradiol,2-Methoxyestradiol (2-MeOE2),zeroshot,244,140,-0.04,0.478,-0.0484,0.0084,100.0
+mouse,drug:3625,Estradiol,2-Methoxyestradiol (2-MeOE2),adamw,244,138,0.4965,0.7823,0.3576,0.1389,-140.2
+mouse,drug:3625,Estradiol,2-Methoxyestradiol (2-MeOE2),xenosf,244,139,0.259,0.6688,0.1537,0.1053,138.9
+rat,drug:2537,Estradiol,2-Methoxyestradiol (2-MeOE2),zeroshot,249,135,0.0254,0.4893,0.0641,-0.0387,100.0
+rat,drug:2537,Estradiol,2-Methoxyestradiol (2-MeOE2),adamw,249,134,0.1943,0.5914,0.1294,0.0649,-102.5
+rat,drug:2537,Estradiol,2-Methoxyestradiol (2-MeOE2),xenosf,249,133,0.0744,0.5659,-0.0568,0.1312,122.5
+rat,drug:3409,Quercetin,Quercetin,zeroshot,235,157,0.1445,0.5697,-0.0235,0.168,100.0
+rat,drug:3409,Quercetin,Quercetin,adamw,235,160,0.2518,0.6714,-0.0725,0.3243,7.6
+rat,drug:3409,Quercetin,Quercetin,xenosf,235,155,0.1793,0.6271,0.0363,0.143,86.6

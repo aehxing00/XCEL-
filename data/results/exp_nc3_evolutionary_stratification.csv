@@ -1,0 +1,4 @@
+stratum,n_genes,zeroshot_rho,zeroshot_auc,xcel_rho,xcel_auc,delta_rho
+Fast_Evolving_Innate_Immune,160,0.0676,0.5752,0.3934,0.6779,0.3258
+Conserved_Core_Metabolic_Cycle,218,0.0166,0.5005,0.3287,0.6583,0.3121
+General_Transcriptome,2616,-0.0116,0.5013,0.4003,0.7132,0.4119
